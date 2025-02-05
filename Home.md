@@ -1,3 +1,15 @@
-Welcome to the project-ohey-that-s-my-jam wiki!
+# Introduction #
+Welcome to OHEY that's my JAM's Wiki (:
 
-We have our first meeting on Jan/28/2025
+# The Team 💪 #
+
+# Meetings 🗓️ # 
+* Meeting Notes
+
+# 💡 Object-Oriented Analysis 
+* CRC Cards
+
+# User Interface
+* UI Mock-ups
+
+# Resources
