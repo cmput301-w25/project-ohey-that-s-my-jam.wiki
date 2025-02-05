@@ -1,3 +1,4 @@
+## <ins>Schedule </ins>
 |📅 **Date + Location** | **Notes** 📝 |
 |------------|--------------|
 | Jan. 28th @ Lab  | *notes*        |
