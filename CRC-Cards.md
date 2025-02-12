@@ -1,3 +1,5 @@
+## Models
+
 ### DatabaseObject
 |Responsibilities|Collaborators|
 |----------------|-------------|
@@ -8,17 +10,56 @@
 ### MoodEvent
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Store mood event information|DatabaseObject|
+|Store date and time mood event was created|DatabaseObject|
+|Store emotional state at mood eve|EmotionalState|
+|Store optional location of mood event|Location|
+|Store optional trigger text of mood event||
+|Store optional social situation enum ("alone", "with one other person", "with two or several people", "with a crowd")||
+|Store reason text of mood event||
+
+### Location
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Store location information||
+|Return simplified physical address||
+
+### EmotionalState
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Store emoji of emotional state||
+|Store colour of emotional state||
+|Store description of emotional state||
 
 ### User
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Unique ID||
-|Username||
-|Profile Picture||
-|Show MoodEvents of accounts being followed||
+|Store username of user||
+|Store profile picture of user||
 
-### Follow
+## Controllers
+
+### DB
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Interface for creating, updating, reading and deleting data from database||
+
+### FirestoreDB
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Get all documents in specified collection|DB|
+|Add new document to specified collection||
+|Delete document with specified reference ID||
+|Update document with specified reference ID||
+
+### OfflineDB
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Get all documents in specified collection|DB|
+|Add new document to specified collection||
+|Delete document with specified reference ID||
+|Update document with specified reference ID||
+
+### FollowHandler
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Given user, show the users that they can follow|User|
