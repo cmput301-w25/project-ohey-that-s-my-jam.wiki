@@ -19,7 +19,7 @@ Hazel Cho | hcho3 | @cho-hazel|
 * [Meeting Notes](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Meeting-Notes)
 
 ## Object-Oriented Analysis 💡
-* CRC Cards
+* [CRC Cards](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/CRC-Cards)
 
 ## User Interface 🎨
 * UI Mock-ups
