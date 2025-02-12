@@ -3,9 +3,10 @@
 ### DatabaseObject
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Store unique item ID||
-|Save state of item to attached database||
-|Delete self from attached database||
+|Store unique item ID|DB|
+|Stores reference to `DB` object that created it||
+|Update state of item in attached database||
+|Delete self in attached database||
 
 ### MoodEvent
 |Responsibilities|Collaborators|
@@ -33,10 +34,16 @@
 ### User
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Get list of users that have requested to follow|FollowController|
-|Get list of users that user is following||
-|Store username of user||
+|Store username of user|DatabaseObject|
 |Store profile picture of user||
+|Store followers list||
+|Store accepted following list||
+
+### FollowRequest
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Store ID of requesting user|DatabaseObject|
+|Store ID of requested user||
 
 ## Helper Classes
 
@@ -61,15 +68,32 @@
 |Add new row to specified table||
 |Delete row with specified ID from specified table||
 
-## Controllers
-
-### FollowController
+### UserManager
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Given user, show the users that they can follow|User|
-|Handle follow requests|DatabaseController|
+|Return list of all users from online database|FirestoreDB|
+|Get list of users that have requested to follow a specified user|FollowRequest|
+|Get list of users that the specified user is following|User|
+|Update users when a follow request is accepted, and delete follow request when it's denied||
 
-### MapViewer
+## Controllers
+
+### MoodEventController
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Add new mood event to offline database|OfflineDB|
+|Sync mood events to online database|FirestoreDB|
+|Get list of mood events of specified user from database|MoodEvent|
+|Return list of mood events with specified filter and sorting|MoodEventFilter|
+|Download mood event image from online database|User|
+|Get event image from local storage, after it's downloaded||
+
+### MoodEventFilter
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|||
+
+### MapController
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Display a map of Mood events from a filtered mood list(history/following list)|User|
