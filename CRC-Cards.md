@@ -19,4 +19,4 @@
 ||Follow|
 ||MoodHistory|
 ||EmotionalState|
-|User||
+||User|
