@@ -33,33 +33,37 @@
 ### User
 |Responsibilities|Collaborators|
 |----------------|-------------|
+|Get list of users that have requested to follow|FollowController|
+|Get list of users that user is following||
 |Store username of user||
 |Store profile picture of user||
 
-## Controllers
+## Helper Classes
 
 ### DB
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Interface for creating, updating, reading and deleting data from database||
+|Interface for creating, updating, reading and deleting data from database|DatabaseObject|
 
 ### FirestoreDB
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Get all documents in specified collection|DB|
+|Update document with specified reference ID in specified collection|DatabaseObject|
 |Add new document to specified collection||
-|Delete document with specified reference ID||
-|Update document with specified reference ID||
+|Delete document with specified reference ID from specified collection||
 
 ### OfflineDB
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Get all documents in specified collection|DB|
-|Add new document to specified collection||
-|Delete document with specified reference ID||
-|Update document with specified reference ID||
+|Get all rows in specified table|DB|
+|Update row with specified ID in specified table|DatabaseObject|
+|Add new row to specified table||
+|Delete row with specified ID from specified table||
 
-### FollowHandler
+## Controllers
+
+### FollowController
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Given user, show the users that they can follow|User|
