@@ -10,6 +10,20 @@
 |----------------|-------------|
 |Store mood event information|DatabaseObject|
 
+#User
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Unique ID||
+|Username||
+|Profile Picture||
+|Show MoodEvents of accounts being followed||
+
+#Follow
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Given user, show the users that they can follow|User|
+|Handle follow requests|DatabaseController|
+
 ### MapViewer
 |Responsibilities|Collaborators|
 |----------------|-------------|
