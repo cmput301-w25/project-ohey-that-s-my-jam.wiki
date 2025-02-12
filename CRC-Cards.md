@@ -76,30 +76,29 @@
 |Get list of users that the specified user is following|User|
 |Update users when a follow request is accepted, and delete follow request when it's denied||
 
+### MoodHistoryFilter
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Filter mood event by reason property|MoodEvent|
+|Filter mood event by created date property||
+|Filter mood event by emotional state||
+
 ## Controllers
 
-### MoodEventController
+### MoodHistoryController
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Add new mood event to offline database|OfflineDB|
 |Sync mood events to online database|FirestoreDB|
 |Get list of mood events of specified user from database|MoodEvent|
-|Return list of mood events with specified filter and sorting|MoodEventFilter|
+|Return list of mood events with specified filter and sorting|MoodHistoryFilter|
 |Download mood event image from online database|User|
 |Get event image from local storage, after it's downloaded||
-
-### MoodEventFilter
-|Responsibilities|Collaborators|
-|----------------|-------------|
-|||
 
 ### MapController
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Display a map of Mood events from a filtered mood list(history/following list)|User|
-|Display a map of mood events that has a location and is within 5 km of the current user location.|DatabaseController|
-||MoodEvent|
-||Follow|
-||MoodHistory|
-||EmotionalState|
-||User|
+|Get all mood events with a location property|MoodHistoryController|
+|Get all mood events from user's following list with a location property|User|
+|Filter mood events by distance|MoodHistoryFilter|
+
