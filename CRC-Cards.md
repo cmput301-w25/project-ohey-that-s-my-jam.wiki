@@ -10,7 +10,7 @@
 |----------------|-------------|
 |Store mood event information|DatabaseObject|
 
-#User
+### User
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Unique ID||
@@ -18,7 +18,7 @@
 |Profile Picture||
 |Show MoodEvents of accounts being followed||
 
-#Follow
+### Follow
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Given user, show the users that they can follow|User|
