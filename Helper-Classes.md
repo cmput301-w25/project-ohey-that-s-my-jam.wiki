@@ -27,8 +27,11 @@
 |Get list of users that the specified user is following|User|
 |Update follow collection when follow request is accepted, and delete follow request when it's rejected|Follow|
 |Add a new user to database||
-|Check if login information is correct||
+|Update user's username||
+|Handle password reset||
+|Check if username and password is correct||
 |Check if username is already in use||
+|Check if email exists in database||
 
 ## MoodHistoryFilter
 |Responsibilities|Collaborators|
