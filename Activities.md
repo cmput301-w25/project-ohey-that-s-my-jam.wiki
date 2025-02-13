@@ -10,7 +10,7 @@
 |----------------|-------------|
 |Display the login page|ProfileActivity|
 |Display input fields for collecting user information||
-|Check if login information is correct|UserManager|
+|Check if login information is correct|[UserManager](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#usermanager)|
 |Displays forgot password button|ForgotPasswordActivity|
 |Validate user input||
 
@@ -19,7 +19,7 @@
 |----------------|-------------|
 |Display the sign up page||
 |Display the input fields for collecting user information||
-|Send new user information to database|UserManager|
+|Send new user information to database|[UserManager](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#usermanager)|
 |Display sign up button||
 |Validate user input||
 
@@ -29,13 +29,13 @@
 |Display forgot password page||
 |Display email input field||
 |Display send email button|ResetPasswordActivity|
-|Check if user's email is in database|UserManager|
+|Check if user's email is in database|[UserManager](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#usermanager)|
 
 ## ResetPasswordActivity
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Display the reset password page||
-|Send reset password email|UserManager|
+|Send reset password email|[UserManager](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#usermanager)|
 |Display input field to enter reset code||
 |Display input fields to update passowrd||
 |Display reset password button||
@@ -43,17 +43,17 @@
 ## MapActivity
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Display map of mood events using Google Maps API|Location|
-|Allow the user to filter mood events|MoodHistoryController|
-||MoodHistoryFilter|
-||User|
+|Display map of mood events using Google Maps API|[Location](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#location)|
+|Allow the user to filter mood events|[MoodHistoryController](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Controllers#moodhistorycontroller)|
+||[MoodHistoryFilter](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#moodhistoryfilter)|
+||[User](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#user)|
 
 ## ProfileActivity
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Display profile page|User|
-|Show username, following and follower count of specified user|UserManager|
-|Show all mood events posted by the user|MoodHistoryController|
+|Show username, following and follower count of specified user|[UserManager](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#usermanager)|
+|Show all mood events posted by the user|[MoodHistoryController](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Controllers#moodhistorycontroller)|
 |Allow user to see following or followers list|FollowListActivity|
 |Allow user to see requests list|RequestsActivity|
 |Allow user to add new mood event|AddMoodFragment|
@@ -61,24 +61,24 @@
 ## FeedActivity
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Get mood events posted by users that have accepted follow request|UserManager|
-|Show mood events in list view|MoodHistoryController|
-|Allow user to specify filters|MoodHistoryFilter|
+|Get mood events posted by users that have accepted follow request|[UserManager](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#usermanager)|
+|Show mood events in list view|[MoodHistoryController](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Controllers#moodhistorycontroller)|
+|Allow user to specify filters|[MoodHistoryFilter](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#moodhistoryfilter)|
 |Allow user to add new mood event|AddMoodFragment|
 
 ## AddMoodFragment
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Display new mood event options|MoodHistoryController|
-|Show possible emotional states|EmotionalState|
-|Display button to add location|Location|
+|Display new mood event options|[MoodHistoryController](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Controllers#moodhistorycontroller)|
+|Show possible emotional states|[EmotionalState](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#emotionalstate)|
+|Display button to add location|[Location](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#location)|
 |Display button to attach an image||
 |Display button to post mood||
 
 ## MoodActivity
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Show details of mood event|MoodEvent|
+|Show details of mood event|[MoodEvent](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#moodevent)|
 |Display button to edit mood event||
 |Enable input fields when editing mode is on||
 |Display button to save updated mood event||
@@ -86,12 +86,12 @@
 ## RequestsActivity
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Display the usernames and profile pictures of user that have requested to follow|UserManager|
-|Handle follow request approval or rejection|User|
-||FollowRequest|
+|Display the usernames and profile pictures of user that have requested to follow|[UserManager](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#usermanager)|
+|Handle follow request approval or rejection|[User](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#user)|
+||[FollowRequest](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#followrequest)|
 
 ## FollowListActivity
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Display username and profile pictures of following or followed users (specified by argument)|UserManager|
+|Display username and profile pictures of following or followed users (specified by argument)|[UserManager](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#usermanager)|
 |Display button to view a user's full profile|ProfileActivity|
