@@ -1,7 +1,7 @@
 ## DatabaseObject
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Store unique item ID|DB|
+|Store unique item ID|[DB](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#db)|
 |Stores reference to `DB` object that created it||
 |Update state of item in attached database||
 |Delete self in attached database||
@@ -9,9 +9,9 @@
 ## MoodEvent
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Store date and time mood event was created|DatabaseObject|
-|Store emotional state at mood eve|EmotionalState|
-|Store optional location of mood event|Location|
+|Store date and time mood event was created|[DatabaseObject](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#databaseobject)|
+|Store emotional state at mood eve|[EmotionalState](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#emotionalstate)|
+|Store optional location of mood event|[Location](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#location)|
 |Store optional trigger text of mood event||
 |Store optional social situation enum ("alone", "with one other person", "with two or several people", "with a crowd")||
 |Store reason text of mood event||
@@ -32,17 +32,17 @@
 ## User
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Store username of user|DatabaseObject|
+|Store username of user|[DatabaseObject](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#databaseobject)|
 |Store profile picture of user||
 
 ## Follow
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Store ID of user following|DatabaseObject|
+|Store ID of user following|[DatabaseObject](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#databaseobject)|
 |Store ID of user being followed||
 
 ## FollowRequest
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Store ID of requesting user|DatabaseObject|
+|Store ID of requesting user|[DatabaseObject](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#databaseobject)|
 |Store ID of requested user||
