@@ -25,6 +25,8 @@
 |Return list of all users from online database|FirestoreDB|
 |Get list of users that have requested to follow a specified user|FollowRequest|
 |Get list of users that the specified user is following|User|
+|Check if login information is correct||
+|Check if username is already in use||
 |Update users when a follow request is accepted, and delete follow request when it's denied||
 
 ## MoodHistoryFilter
