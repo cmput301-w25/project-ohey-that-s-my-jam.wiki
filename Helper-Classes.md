@@ -1,31 +1,31 @@
 ## DB
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Interface for creating, updating, reading and deleting data from database|DatabaseObject|
+|Interface for creating, updating, reading and deleting data from database|[DatabaseObject](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#databaseobject)|
 
 ## FirestoreDB
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Get all documents in specified collection|DB|
-|Update document with specified reference ID in specified collection|DatabaseObject|
+|Get all documents in specified collection|[DB](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#db)|
+|Update document with specified reference ID in specified collection|[DatabaseObject](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#databaseobject)|
 |Add new document to specified collection||
 |Delete document with specified reference ID from specified collection||
 
 ## OfflineDB
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Get all rows in specified table|DB|
-|Update row with specified ID in specified table|DatabaseObject|
+|Get all rows in specified table|[DB](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#db)|
+|Update row with specified ID in specified table|[DatabaseObject](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#databaseobject)|
 |Add new row to specified table||
 |Delete row with specified ID from specified table||
 
 ## UserManager
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Return list of all users from online database|FirestoreDB|
-|Get list of users that have requested to follow a specified user|FollowRequest|
-|Get list of users that the specified user is following|User|
-|Update follow collection when follow request is accepted, and delete follow request when it's rejected|Follow|
+|Return list of all users from online database|[FirestoreDB](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#firestoredb)|
+|Get list of users that have requested to follow a specified user|[FollowRequest](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#followrequest)|
+|Get list of users that the specified user is following|[User](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#user)|
+|Update follow collection when follow request is accepted, and delete follow request when it's rejected|[Follow](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#follow)|
 |Add a new user to database||
 |Update user's username||
 |Handle password reset||
@@ -36,6 +36,6 @@
 ## MoodHistoryFilter
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Filter mood event by reason property|MoodEvent|
+|Filter mood event by reason property|[MoodEvent](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#moodevent)|
 |Filter mood event by created date property||
 |Filter mood event by emotional state||
