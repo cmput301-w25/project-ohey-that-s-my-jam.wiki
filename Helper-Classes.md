@@ -25,7 +25,7 @@
 |Return list of all users from online database|FirestoreDB|
 |Get list of users that have requested to follow a specified user|FollowRequest|
 |Get list of users that the specified user is following|User|
-|Handle follow collection when follow request is accepted, and delete follow request when it's reject|Follow|
+|Update follow collection when follow request is accepted, and delete follow request when it's rejected|Follow|
 |Add a new user to database||
 |Check if login information is correct||
 |Check if username is already in use||
