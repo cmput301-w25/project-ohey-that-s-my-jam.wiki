@@ -52,7 +52,7 @@
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Display profile page|[User](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#user)|
-|Show username, following and follower count of specified user|[UserManager](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#usermanager)|
+|Show username, profile picture, following and follower count of specified user|[UserManager](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#usermanager)|
 |Show all mood events posted by the user|[MoodHistoryController](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Controllers#moodhistorycontroller)|
 |Allow user to see following or followers list|FollowListActivity|
 |Allow user to see requests list|RequestsActivity|
