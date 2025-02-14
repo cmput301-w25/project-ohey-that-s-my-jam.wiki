@@ -18,6 +18,6 @@
 ![Mockups](https://github.com/user-attachments/assets/0cbbf08c-f496-4df7-9cfe-5843e13d5144)
 
 ### For You Page
-![Mockups](https://github.com/user-attachments/assets/553fbda0-ecc5-4515-ac26-f2cb7a4f83b6)
+![Mockups](https://github.com/user-attachments/assets/4be1b118-e809-4b62-8a2d-694195dd1388)
 
 
