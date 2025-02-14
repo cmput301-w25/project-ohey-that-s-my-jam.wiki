@@ -16,7 +16,7 @@
 ![Mockups](https://github.com/user-attachments/assets/39183155-1f8b-44e8-80b9-57e9fafd4055)
 
 ### Requests Flow
-![Mockups](https://github.com/user-attachments/assets/438682bb-a9aa-4474-a6c7-3fa568aa9741)
+![Mockups](https://github.com/user-attachments/assets/66976e0f-7ebd-4f7f-a4b9-568155e637fa)
 
 ### For You Page
 ![Mockups](https://github.com/user-attachments/assets/15768a6d-c57a-498e-a513-bc353b01ace4)
