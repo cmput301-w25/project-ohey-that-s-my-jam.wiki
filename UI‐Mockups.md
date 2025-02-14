@@ -1,5 +1,6 @@
 # Storyboard Screen Descriptions
-![Mockups](https://github.com/user-attachments/assets/e7a166bd-d754-4883-8e5e-e8e9a2da60cb)
+![Mockups](https://github.com/user-attachments/assets/f31dca15-21f3-4776-942f-694556119475)
+
 
 # Storyboard Diagrams
 ### LogIn/Signup/Forgot Password Screen
@@ -15,11 +16,12 @@
 ![Mockups](https://github.com/user-attachments/assets/39183155-1f8b-44e8-80b9-57e9fafd4055)
 
 ### Requests Flow
-![Mockups](https://github.com/user-attachments/assets/0cbbf08c-f496-4df7-9cfe-5843e13d5144)
+![Mockups](https://github.com/user-attachments/assets/438682bb-a9aa-4474-a6c7-3fa568aa9741)
 
 ### For You Page
-![Mockups](https://github.com/user-attachments/assets/4be1b118-e809-4b62-8a2d-694195dd1388)
+![Mockups](https://github.com/user-attachments/assets/15768a6d-c57a-498e-a513-bc353b01ace4)
 
 ### Filter Mood Following List
-![Mockups](https://github.com/user-attachments/assets/db84b788-6f59-4964-9c21-8210a7e49225)
+![Mockups](https://github.com/user-attachments/assets/8db01d4e-501a-49f3-94da-0d19caca4206)
+
 
