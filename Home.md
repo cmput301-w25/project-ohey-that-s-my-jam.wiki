@@ -22,6 +22,6 @@ Hazel Cho | hcho3 | @cho-hazel|
 * [CRC Cards](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/CRC-Cards)
 
 ## User Interface 🎨
-* [UI Mock-ups](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/User-Interface-Mocksups)
+* [UI Mock-ups](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/UI%E2%80%90Mockups)
 
 ## Resources
