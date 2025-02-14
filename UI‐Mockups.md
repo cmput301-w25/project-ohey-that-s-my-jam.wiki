@@ -12,7 +12,7 @@
 <img width="796" alt="Screenshot 2025-02-14 at 1 37 06 PM" src="https://github.com/user-attachments/assets/00ace13c-34a6-4eff-9a13-e7c1674bb1be" />
 
 ### Add/Delete/Edit Mood Event
-<img width="1257" alt="Screenshot 2025-02-14 at 1 40 28 PM" src="https://github.com/user-attachments/assets/ceb8c4bd-3507-4ffa-932a-b4c0a875c0c5" />
+<img width="1290" alt="Screenshot 2025-02-14 at 3 20 02 PM" src="https://github.com/user-attachments/assets/f73ff4e5-e3c1-4b2c-976d-3e231c86c902" />
 
 ### Requests Flow
 <img width="934" alt="Screenshot 2025-02-14 at 1 51 04 PM" src="https://github.com/user-attachments/assets/40d5cf8c-3e47-4389-b907-3a7978196de5" />
