@@ -1,4 +1,5 @@
 # Storyboard Screen Descriptions
+![ScreenDescriptions](https://github.com/user-attachments/assets/46541fe9-d269-4398-b775-6b25ac6a05fd)
 
 # Storyboard Diagrams
 ### LogIn/Signup/Forgot Password Screen
