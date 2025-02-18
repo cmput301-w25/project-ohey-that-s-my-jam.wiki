@@ -4,7 +4,7 @@
 | Jan. 28th @ Lab  | *[Introductions + Expectations](https://docs.google.com/document/d/13F7L2T2fzzWRD0R5RjVddJa91IN3jpPmUrIZ9fjBRXM/edit?tab=t.0)*        |
 | Feb. 4th  @ Lab   | *[GitHub Tips + Project 2 Examples](https://docs.google.com/document/d/17Ae0L-aXexrp9sF9VK-_rxIcf2c5AS6oq4gT4BVkVgI/edit?tab=t.0)* | 
 | Feb. 11 @ Lab    | *[Assign Tasks + Pacing Workload](https://docs.google.com/document/d/146FLOrqq0sqwj0YszLn_DZETI4bAEQ_ubUOdFMJ7XOE/edit?tab=t.0)*  |  
-| Feb. 17 @ Discord|  |  
+| Feb. 17 @ Discord|  *[Assigned Tasks + Overview of Project 2 Submission](https://docs.google.com/document/d/1_uTlUA9X9TmMqooK-FrO6yJz2tg2PlhZECJuqFqQSDE/edit?tab=t.0)*|  
 | 📚 **Reading Week** |  |  
 | Feb. 24    | |  
 | Mar. 4     |  |  
