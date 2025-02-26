@@ -6,7 +6,7 @@
 | Feb. 11 @ Lab    | *[Assign Tasks + Pacing Workload](https://docs.google.com/document/d/146FLOrqq0sqwj0YszLn_DZETI4bAEQ_ubUOdFMJ7XOE/edit?tab=t.0)*  |  
 | Feb. 17 @ Discord|  *[Assigned Tasks + Overview of Project 2 Submission](https://docs.google.com/document/d/1_uTlUA9X9TmMqooK-FrO6yJz2tg2PlhZECJuqFqQSDE/edit?tab=t.0)*|  
 | 📚 **Reading Week** |  |  
-| Feb. 24    | |  
+| Feb. 25    |*[Test Code + UML Diagrams](https://docs.google.com/document/d/1f0oll6rb0YTtPdKKjyb8zmRL0-fYOJ4qXn18rhj07YY/edit?tab=t.0)* |  
 | Mar. 4     |  |  
 | Mar. 11    |  |  
 | Mar. 18    |  |  
