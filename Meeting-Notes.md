@@ -7,6 +7,7 @@
 | Feb. 17 @ Discord|  *[Assigned Tasks + Overview of Project 2 Submission](https://docs.google.com/document/d/1_uTlUA9X9TmMqooK-FrO6yJz2tg2PlhZECJuqFqQSDE/edit?tab=t.0)*|  
 | 📚 **Reading Week** |  |  
 | Feb. 25    |*[Test Code + UML Diagrams](https://docs.google.com/document/d/1f0oll6rb0YTtPdKKjyb8zmRL0-fYOJ4qXn18rhj07YY/edit?tab=t.0)* |  
+| Feb. 28 @ Discord|*[Assign Task + Quick Update](https://docs.google.com/document/d/1U8ODOeX3YFfNMgdQenOPETyAxNHbef3w14IyFqZgKEA/edit?usp=sharing)* |  
 | Mar. 4     |  |  
 | Mar. 11    |  |  
 | Mar. 18    |  |  
