@@ -4,7 +4,7 @@
 
 # Storyboard Diagrams
 ### LogIn/Signup/Forgot Password Screen
-![LogIn:SignUp](https://github.com/user-attachments/assets/52f91a6e-5676-4865-9aa0-c541d6a084f7)
+![LogIn:SignUp]![InitialScreens](https://github.com/user-attachments/assets/8c9685e0-fd6b-4770-97b9-f6008f588815)
 
 ### Map Screen
 ![MapScreen](https://github.com/user-attachments/assets/4873246f-0c73-428e-8f19-1fb10ba9bf49)
