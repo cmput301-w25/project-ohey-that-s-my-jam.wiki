@@ -25,3 +25,4 @@ Hazel Cho | hcho3 | @cho-hazel|
 * [UI Mock-ups](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/UI%E2%80%90Mockups)
 
 ## Resources
+- [Sprint Plans](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Sprint-Plans)
