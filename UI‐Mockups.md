@@ -1,5 +1,5 @@
 # Storyboard Screen Descriptions
-![Mockups](https://github.com/user-attachments/assets/065f92f7-b30e-49bd-878d-90f30bf1fa44))
+![Mockups](https://github.com/user-attachments/assets/18051e74-b929-4ed6-b613-03c34af60867)
 
 # Storyboard Diagrams
 ### Initial Screens
