@@ -1,2 +1,2 @@
 # UML Diagram
-![project_part_3_uml](https://github.com/user-attachments/assets/99599bfa-2f84-4870-a265-0ca82630d5b8)
+![project_part_3_uml](https://github.com/user-attachments/assets/a27f310a-12ea-4bbf-9419-5fe3dffd09a0)
