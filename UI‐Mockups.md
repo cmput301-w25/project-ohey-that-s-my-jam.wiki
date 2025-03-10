@@ -1,10 +1,9 @@
 # Storyboard Screen Descriptions
-![Mockups](https://github.com/user-attachments/assets/397342ca-5dad-48dc-bd38-d8b388ffe913)
-
+![Mockups](https://github.com/user-attachments/assets/065f92f7-b30e-49bd-878d-90f30bf1fa44))
 
 # Storyboard Diagrams
-### LogIn/Signup/Forgot Password Screen
-![LogIn:SignUp]![InitialScreens](https://github.com/user-attachments/assets/8c9685e0-fd6b-4770-97b9-f6008f588815)
+### Initial Screens
+![initialscreen](https://github.com/user-attachments/assets/3129f8b3-bc70-44f7-a90f-023e6850ac51)
 
 ### Map Screen
 ![MapScreen](https://github.com/user-attachments/assets/4873246f-0c73-428e-8f19-1fb10ba9bf49)
