@@ -16,11 +16,22 @@
 | [Create and implement the AlertDialog for adding and editing mood events](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/165) | Maria    | Completed | High     |          |
 | [Implement follow method](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/159)                                                 | Jospin   | Completed | Medium   |          |
 | [Structure "res/layout" folder](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/161)                                           | Maria    | Archived  | Low      |          |
-| [Implement followers and following pages](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/178)                                 | Yves     | Completed | Medium   |          |
-| [Implement profile page](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/176)                                                  | Ethan    | Completed | High     |          |
 | [Show and implement welcome page](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/170)                                         | Hazel    | Completed | High     |          |
 | [Bug fixing 🕵](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/179)                                                           | Oba      | Completed | Low      |          |
 | [Implement login and sign up pages](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/172)                                       | Oba      | Completed | High     |          |
 | [Write adapter for `Follow` model class](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/162)                                  | Yves     | Completed | Low      |          |
 | [Implement For-You Page](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/166)                                                  | Jospin   | Completed | High     |          |
-                                                                                                                                              
+## Sprint 3 (10.03-14.03)
+| Task                                                                                                             | Assigned | Status    | Priority | Comments |
+| ---------------------------------------------------------------------------------------------------------------- | -------- | --------- | -------- | -------- |
+| [Write tests for model classes](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/184)           | Ethan    | Completed | Medium   |          |
+| [Write UI tests for initial app screens](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/205)  | Hazel    | Completed | Medium   |          |
+| [Allow users to delete a mood event](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/pull/227)        | Hazel    | Completed | Low      |          |
+| [Start implement filtering and sorting](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/222)   | Oba      | Completed | Medium   |          |
+| [Fix up mood event lists UI](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/pull/219)                | Maria    | Completed | Low      |          |
+| [Write UI tests for Profile page](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/pull/212)           | Ethan    | Completed | Medium   |          |
+| [Write tests for FirestoreDB class](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/pull/226)         | Jospin   | Completed | Medium   |          |
+| [Implement FollowHandler class](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/pull/202)             | Jospin   | Completed | High     |          |
+| [Add ability to show emojis in text](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/pull/194)        | Maria    | Completed | Medium   |          |
+| [Implement followers and following pages](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/178) | Yves     | Completed | High     |          |
+| [Show details of mood event on click](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/pull/215)       | Oba      | Completed | Medium   |          |
