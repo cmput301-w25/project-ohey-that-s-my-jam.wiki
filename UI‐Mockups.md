@@ -11,14 +11,14 @@
 ### Filter Mood History List 
 ![Mockups](https://github.com/user-attachments/assets/3e83296f-97bc-4e71-b5c8-a179328ac895)
 
-### Add/Delete/Edit Mood Event
-![Mockups (4)](https://github.com/user-attachments/assets/17ec570e-b16d-4453-b92f-47362f740dc2)
+### Add/Edit Mood Event
+![Mockups (4)](https://github.com/user-attachments/assets/e72995da-1b0b-4362-ab63-c2ebc28eaf82)
 
 ### Requests Flow
 ![Mockups](https://github.com/user-attachments/assets/d3fefde7-533c-4a57-9528-f5d948c0b03a)
 
-### For You Page
-![Mockups (2)](https://github.com/user-attachments/assets/97b464d8-0778-4aa8-9a98-42ebc09b6e4c)
+### For You Page/Delete Mood Event
+![Mockups (3)](https://github.com/user-attachments/assets/bb06a590-47a5-4013-974a-613cae3f6456)
 
 ### Filter Mood Following List
 ![Mockups](https://github.com/user-attachments/assets/30991f09-6bb0-4ba8-bbed-db8f8d4a56a2)
