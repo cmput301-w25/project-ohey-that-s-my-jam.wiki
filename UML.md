@@ -1,5 +1,2 @@
-# Legend
-![umlLegend](https://github.com/user-attachments/assets/8e8bd257-7e0d-4895-a2da-5e069ce791fb)
-
 # UML Diagram
-![umlDiagram](https://github.com/user-attachments/assets/bf47ab6b-1c2d-4e72-997d-5871e2a16353)
+![project_part_3_uml](https://github.com/user-attachments/assets/7d025670-2d7e-4278-9c38-5a9fdcd4b7de)
