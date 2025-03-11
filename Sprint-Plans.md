@@ -21,7 +21,7 @@
 | [Implement login and sign up pages](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/172)                                       | Oba      | Completed | High     |          |
 | [Write adapter for `Follow` model class](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/162)                                  | Yves     | Completed | Low      |          |
 | [Implement For-You Page](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/166)                                                  | Jospin   | Completed | High     |          |
-## Sprint 3 (10.03-14.03)
+## Sprint 2.5 (8.03-10.03)
 | Task                                                                                                             | Assigned | Status    | Priority | Comments |
 | ---------------------------------------------------------------------------------------------------------------- | -------- | --------- | -------- | -------- |
 | [Write tests for model classes](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/184)           | Ethan    | Completed | Medium   |          |
@@ -35,3 +35,5 @@
 | [Add ability to show emojis in text](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/pull/194)        | Maria    | Completed | Medium   |          |
 | [Implement followers and following pages](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/178) | Yves     | Completed | High     |          |
 | [Show details of mood event on click](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/pull/215)       | Oba      | Completed | Medium   |          |
+
+## Sprint 3 (11.03-14.03)
