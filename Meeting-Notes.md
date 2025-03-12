@@ -8,8 +8,8 @@
 | 📚 **Reading Week** |  |  
 | Feb. 25    |*[Test Code + UML Diagrams](https://docs.google.com/document/d/1f0oll6rb0YTtPdKKjyb8zmRL0-fYOJ4qXn18rhj07YY/edit?tab=t.0)* |  
 | Feb. 28 @ Discord|*[Assign Task + Quick Update](https://docs.google.com/document/d/1U8ODOeX3YFfNMgdQenOPETyAxNHbef3w14IyFqZgKEA/edit?usp=sharing)* |  
-| Mar. 4     |  |  
-| Mar. 11    |  |  
+| Mar. 4     | *[Discussing Milestone + Last Lab](https://docs.google.com/document/d/1m38XVsqyirKsNg71vGMgMDYZ30RhY4g9bf-5dPuLQVA/edit?tab=t.0)* |  
+| Mar. 11    | *[Reviewing + Assigning New User Stories](https://docs.google.com/document/d/1yxamQJOUn56tVx8m0jQOA4bt3SNLltBXUzNnIDyQpHY/edit?tab=t.0)*  | 
 | Mar. 18    |  |  
 | Mar. 25    |  |  
 | ⭐ **Project Presentations**|
