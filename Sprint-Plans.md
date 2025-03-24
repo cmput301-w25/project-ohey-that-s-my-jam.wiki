@@ -20,7 +20,7 @@
 | [Implement profile page](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/176) | Ethan | Completed | High |  |
 | [Create and implement the AlertDialog for adding and editing mood events](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/165) | Maria | Completed | High |  |
 | [Implement follow method](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/159) | Jospin | Completed | Medium |  |
-| [Structure "res/layout" folder](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/161) | Maria | Archived | Low |  |
+| [Structure "res/layout" folder](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/161) | Maria | Archived | Low | Not good use of time |
 | [Show and implement welcome page](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/170) | Hazel | Completed | High |  |
 | [Bug fixing 🕵](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/179) | Oba | Completed | Low |  |
 | [Implement login and sign up pages](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/172) | Oba | Completed | High |  |
@@ -47,20 +47,39 @@
 
 | Task | Assigned | Status | Priority | Comments |
 | --- | --- | --- | --- | --- |
-| [Remove “trigger” property in `MoodEvent` class (and also UI)](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/241) | Jospin | To-do | Low |  |
-| [Implement visibility option in add/edit mood event popup and timeline](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/234) | Jospin | To-do | Medium |  |
-| [Change “reason” text field to limit to max 200 characters](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/23) | Maria | To-do | Low |  |
-| [Implement “People You May Know” screen](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/246) | Yves | To-do | High |  |
-| [Navigate to a user’s profile page when clicked on “People You May Know” screen](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/248)  | Yves | To-do | Medium |  |
-| Implement filtering system for mood events | Oba | To-do | High | All of user story 4 |
-| [View all users that requested to follow current user](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/237) | Jospin | To-do | High |  |
-| [Allow users to comment on mood events](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/238) | Hazel | To-do | High |  |
-| [Show only top 3 mood events in timeline](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/240) | Oba | To-do | Low |  |
-| Implement map functionality | Ethan | To-do | High | All of user story 6 |
+| [Remove “trigger” property in `MoodEvent` class (and also UI)](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/241) | Jospin | Done | Low |  |
+| [Implement visibility option in add/edit mood event popup and timeline](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/234) | Jospin | Done | Medium |  |
+| [Change “reason” text field to limit to max 200 characters](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/23) | Maria | Done | Low |  |
+| [Implement “People You May Know” screen](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/246) | Yves | Done | High |  |
+| [Navigate to a user’s profile page when clicked on “People You May Know” screen](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/248)  | Yves & Oba | Done | Medium |  |
+| Implement filtering system for mood events | Oba | Done | High | All of user story 4 |
+| [View all users that requested to follow current user](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/237) | Yves | Done | High |  |
+| [Allow users to comment on mood events](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/238) | Hazel | In Progress | High |  |
+| [Allow users to add their location to a mood event](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/pull/285) | Ethan | Done | High |  |
+| [Allow user to attach an image to their mood event](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/pull/280) | Maria | Done | High |  |
 
 ## Sprint 4 (17.03-21.03)
 
 | Task | Assigned | Status | Priority | Comments |
 | --- | --- | --- | --- | --- |
-| [Add unfollow functionality and show all mood events of followed user in their respective profile page](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/249) | Yves | To-do | High |  |
-| [Allow current user to grant follow permission to other users](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/10) | Jospin | To-do | High |  |
+| [Add unfollow functionality and show all mood events of followed user in their respective profile page](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/249) | Yves & Oba | Done | High |  |
+| [Allow current user to grant follow permission to other users](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/10) | Jospin & Yves | Done | High |  |
+| [Show only top 3 mood events in timeline](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/240) | Oba | Done | Low |  |
+| Major UI updates and fixes | Maria | Done  | Medium |  |
+| [Allow user to remove selected mood event image](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/pull/289) | Maria | Done | Medium |  |
+| Implement map functionality | Ethan | In Progress | High | All of user story 6 |
+| [Allow users to comment on mood events](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/238) | Hazel | Done | High |  |
+
+## Sprint 5 (24.03-28.03)
+
+| Task | Assigned | Status | Priority | Comments |
+| --- | --- | --- | --- | --- |
+| Implement map functionality | Ethan | In Progress | High | All of user story 6 |
+| Add logout button to profile page | Oba | Done | Low |  |
+| Write UI tests | Hazel | In Progress | High |  |
+| Write Javadocs for all methods | Yves | In Progress | Medium |  |
+| Update Figma and UML diagram | Maria | In Progress | High |  |
+| Work on WOW factor | Jospin | In Progress | Medium |  |
+| Update CRC cards and Github Wiki | Oba | To-do | Medium |  |
+| Write unit tests for helper classes | Oba | To-do | High |  |
+| Test! Test!! Test!!! | All members | To-do | High |  |
