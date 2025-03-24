@@ -75,11 +75,12 @@
 | Task | Assigned | Status | Priority | Comments |
 | --- | --- | --- | --- | --- |
 | Implement map functionality | Ethan | In Progress | High | All of user story 6 |
-| Add logout button to profile page | Oba | Done | Low |  |
-| Write UI tests | Hazel | In Progress | High |  |
+| [Add logout button to profile page](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/321) | Oba | Done | Low |  |
+| Write UI tests for [mood events](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/287), [filter popup](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/288) and [commenting](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/286) | Hazel | In Progress | High |  |
 | Write Javadocs for all methods | Yves | In Progress | Medium |  |
-| Update Figma and UML diagram | Maria | In Progress | High |  |
-| Work on WOW factor | Jospin | In Progress | Medium |  |
-| Update CRC cards and Github Wiki | Oba | To-do | Medium |  |
+| [Update Figma and UML diagram](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/306) | Maria | In Progress | High |  |
+| Work on WOW factor | Jospin | In Progress | Medium | User story 8 |
+| [Update CRC cards and Github Wiki](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/323) | Oba | To-do | Medium |  |
 | Write unit tests for helper classes | Oba | To-do | High |  |
 | Test! Test!! Test!!! | All members | To-do | High |  |
+| Show profile picture in details page | Maria | To-do | Low | |
