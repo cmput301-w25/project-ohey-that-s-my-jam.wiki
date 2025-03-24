@@ -81,6 +81,6 @@
 | [Update Figma and UML diagram](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/306) | Maria | In Progress | High |  |
 | Work on WOW factor | Jospin | In Progress | Medium | User story 8 |
 | [Update CRC cards and Github Wiki](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/323) | Oba | To-do | Medium |  |
-| Write unit tests for helper classes | Oba | To-do | High |  |
+| [Write unit tests for helper classes](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/325) | Oba | To-do | High |  |
 | Test! Test!! Test!!! | All members | To-do | High |  |
-| Show profile picture in details page | Maria | To-do | Low | |
+| [Show profile picture in details page](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/issues/324) | Maria | To-do | Low | |
