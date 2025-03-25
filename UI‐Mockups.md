@@ -12,7 +12,7 @@
 ![Mockups](https://github.com/user-attachments/assets/3e83296f-97bc-4e71-b5c8-a179328ac895)
 
 ### Add/Edit Mood Event
-![Mockups (4)](https://github.com/user-attachments/assets/e72995da-1b0b-4362-ab63-c2ebc28eaf82)
+![Mockups](https://github.com/user-attachments/assets/2795a847-0526-40d6-8069-e15a4355f8b9)
 
 ### Requests Flow
 ![Mockups](https://github.com/user-attachments/assets/d3fefde7-533c-4a57-9528-f5d948c0b03a)
