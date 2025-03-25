@@ -15,7 +15,7 @@
 ![Mockups](https://github.com/user-attachments/assets/caa0dfc6-70a2-49fd-b7a1-95eeb5af129d)
 
 ### Timeline
-![Mockups](https://github.com/user-attachments/assets/19e0d8fc-1ebd-4b9d-ad15-0f1dba8fac96)
+![Mockups](https://github.com/user-attachments/assets/8fe553f1-5613-4c29-bd78-6ed486fca45a)
 
 ### Profile & List Screens 
 ![Mockups](https://github.com/user-attachments/assets/2d3add7f-72e3-48f4-9ecf-83959f42daed)
