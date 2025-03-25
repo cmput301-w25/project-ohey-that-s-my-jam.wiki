@@ -8,9 +8,6 @@
 ### Map Screen
 ![MapScreen](https://github.com/user-attachments/assets/4873246f-0c73-428e-8f19-1fb10ba9bf49)
 
-### Filter Mood History List 
-![Mockups](https://github.com/user-attachments/assets/3e83296f-97bc-4e71-b5c8-a179328ac895)
-
 ### Add/Edit Mood Event
 ![Mockups](https://github.com/user-attachments/assets/caa0dfc6-70a2-49fd-b7a1-95eeb5af129d)
 
@@ -20,8 +17,8 @@
 ### Profile & List Screens 
 ![Mockups](https://github.com/user-attachments/assets/2d3add7f-72e3-48f4-9ecf-83959f42daed)
 
+### Filter Mood History List 
+![Mockups](https://github.com/user-attachments/assets/3e83296f-97bc-4e71-b5c8-a179328ac895)
+
 ### Filter Mood Following List
-![Mockups](https://github.com/user-attachments/assets/30991f09-6bb0-4ba8-bbed-db8f8d4a56a2)
-
-
-
+![Mockups](https://github.com/user-attachments/assets/d8d6ae48-9712-4472-aa7a-0a30563c7f80)
