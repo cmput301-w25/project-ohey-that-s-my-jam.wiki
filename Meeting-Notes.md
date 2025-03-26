@@ -10,7 +10,7 @@
 | Feb. 28 @ Discord|*[Assign Task + Quick Update](https://docs.google.com/document/d/1U8ODOeX3YFfNMgdQenOPETyAxNHbef3w14IyFqZgKEA/edit?usp=sharing)* |  
 | Mar. 4  @ Lab   | *[Discussing Milestone Progress + Last Lab](https://docs.google.com/document/d/1m38XVsqyirKsNg71vGMgMDYZ30RhY4g9bf-5dPuLQVA/edit?tab=t.0)* |  
 | Mar. 11 @ Google Meetings  | *[App Demo,](https://docs.google.com/document/d/1tl1RhoRjYThZcpWGw-DYvBv_uFeD6Yzk4D8qkO5C7O0/edit?tab=t.0)* *[Reviewing + Assigning New User Stories](https://docs.google.com/document/d/1yxamQJOUn56tVx8m0jQOA4bt3SNLltBXUzNnIDyQpHY/edit?tab=t.0)*  | 
-| Mar. 18    |  |  
+| Mar. 18    |*[Demo](https://docs.google.com/document/d/1RtJAFoksY4V43aZLypcz6EMJVv_CSbBiqa_LKOOtwis/edit?tab=t.0)* |  
 | Mar. 25    |  |  
 | ⭐ **Project Presentations**|
 
