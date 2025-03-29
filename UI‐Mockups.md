@@ -1,12 +1,12 @@
 # Storyboard Screen Descriptions
-![Mockups copy](https://github.com/user-attachments/assets/7a043143-c162-415e-b15a-1e11516f5037)
+![Mockups](https://github.com/user-attachments/assets/2a6e7482-2b55-43d7-96ff-665c5a622947)
 
 # Storyboard Diagrams
 ### Initial Screens
 ![initialscreen](https://github.com/user-attachments/assets/3129f8b3-bc70-44f7-a90f-023e6850ac51)
 
 ### Map Screen
-![Mockups](https://github.com/user-attachments/assets/b559e585-873f-4c86-9be0-85b9c29c6b1a)
+![Mockups](https://github.com/user-attachments/assets/797d99fe-ea6c-417d-a2f1-51a158eb769a)
 
 ### Add/Edit Mood Event
 ![Mockups](https://github.com/user-attachments/assets/caa0dfc6-70a2-49fd-b7a1-95eeb5af129d)
