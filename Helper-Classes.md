@@ -52,10 +52,19 @@
 |Add a new comment to the Firestore database|FirestoreDB<Comment>|
 |Return comment counts for a given mood event||
 |Provide callback interfaces for comment updates and count results|Comment, CommentCallback, CommentCountsCallback|
-## CommentHandler
+
+## CustomImageSpan
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Extend ImageSpan to customize alignment and rendering of inline images (emojis)|ImageSpan|
 |Adjust vertical positioning of image spans relative to text baseline using FontMetricsInt|Paint, Canvas, Drawable| 
 |Override default drawing behavior to improve emoji/image alignment visually||
 
+## ImageHandler
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Upload an image to Firebase Storage and return the download URL asynchronously|FirebaseStorage, UploadTask, UploadCallback|
+|Load images into ImageViews using Glide (standard, blurred, and circular)|Glide, RequestOptions, ImageView| 
+|Retrieve the file extension from an image Uri|MimeTypeMap, ContentResolver|
+|Retrieve the file size of an image given its Uri|AssetFileDescriptor, ContentResolver|
+|Define a callback interface for handling upload success/failure|UploadCallback| 
