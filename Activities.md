@@ -5,7 +5,7 @@
 |Display a button for login|LoginActivity|
 |Display a button for sign up|SignUpActivity|
 
-## LoginActivity
+## LoginFragment
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Display the login page|ProfileActivity|
@@ -40,7 +40,7 @@
 |Display input fields to update passowrd||
 |Display reset password button||
 
-## MapActivity
+## MapsFragment
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Display map of mood events using Google Maps API|[Location](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#location)|
