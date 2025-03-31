@@ -8,13 +8,12 @@
 ## LoginFragment
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Display the login page|ProfileActivity|
+|Display the login page|InitialActivity|
 |Display input fields for collecting user information||
 |Check if login information is correct|[UserManager](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#usermanager)|
-|Displays forgot password button|ForgotPasswordActivity|
 |Validate user input||
 
-## SignupActivity
+## SignupFragment
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Display the sign up page||
@@ -22,23 +21,6 @@
 |Send new user information to database|[UserManager](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#usermanager)|
 |Display sign up button||
 |Validate user input||
-
-## ForgotPasswordActivity
-|Responsibilities|Collaborators|
-|----------------|-------------|
-|Display forgot password page||
-|Display email input field||
-|Display send email button|ResetPasswordActivity|
-|Check if user's email is in database|[UserManager](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#usermanager)|
-
-## ResetPasswordActivity
-|Responsibilities|Collaborators|
-|----------------|-------------|
-|Display the reset password page||
-|Send reset password email|[UserManager](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#usermanager)|
-|Display input field to enter reset code||
-|Display input fields to update passowrd||
-|Display reset password button||
 
 ## MapsFragment
 |Responsibilities|Collaborators|
@@ -82,13 +64,6 @@
 |Display button to edit mood event||
 |Enable input fields when editing mode is on||
 |Display button to save updated mood event||
-
-## RequestsActivity
-|Responsibilities|Collaborators|
-|----------------|-------------|
-|Display the usernames and profile pictures of user that have requested to follow|[UserManager](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#usermanager)|
-|Handle follow request approval or rejection|[User](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#user)|
-||[FollowRequest](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#followrequest)|
 
 ## FollowListFragment 
 |Responsibilities|Collaborators|
