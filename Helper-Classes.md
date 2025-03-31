@@ -81,9 +81,9 @@
 ## MoodEventsManager
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Retrieve mood events from Firestore based on filters (public, private, with location)|FirestoreDB<MoodEvent>, MoodEvent|
-|Return mood events as LiveData for UI observation|LiveData, MutableLiveData| 
-|Retrieve mood events with associated user data|UserManager, User|
-|Add, update, or delete mood events in the database|FirestoreDB<MoodEvent>|
-|Store and reuse the last applied filter for consistency|MoodHistoryFilter|
-
+|Add new mood event to offline database|[OfflineDB](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#offlinedb)|
+|Sync mood events to online database|[FirestoreDB](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#firestoredb)|
+|Get list of mood events of specified user from database|[MoodEvent](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#moodevent)|
+|Return list of mood events with specified filter and sorting|[MoodHistoryFilter](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#moodhistoryfilter)|
+|Download mood event image from online database|[User](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#user)|
+|Get event image from local storage, after it's downloaded||
