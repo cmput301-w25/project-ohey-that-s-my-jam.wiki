@@ -37,13 +37,6 @@
 |Get list of users that the specified user is following|[User](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#user)|
 |Update follow collection when follow request is accepted|[Follow](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#follow)|
 
-## MoodHistoryFilter
-|Responsibilities|Collaborators|
-|----------------|-------------|
-|Filter mood event by reason property|[MoodEvent](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#moodevent)|
-|Filter mood event by created date property||
-|Filter mood event by emotional state||
-
 ## CommentHandler
 |Responsibilities|Collaborators|
 |----------------|-------------|
