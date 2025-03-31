@@ -90,11 +90,13 @@
 |Handle follow request approval or rejection|[User](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#user)|
 ||[FollowRequest](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#followrequest)|
 
-## FollowListActivity
+## FollowListFragment 
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Display username and profile pictures of following or followed users (specified by argument)|[UserManager](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#usermanager)|
-|Display button to view a user's full profile|ProfileActivity|
+|Display username and profile pictures of following or followed users|FollowHandler, User|NavHostFragment, FollowListFragmentDirections|
+|Set up ListView with appropriate adapter based on the context (followers, following, requests, people you may know|FollowersListViewAdapter, RequestsListViewAdapter|
+|Search/filter users in the all list||
+|Handle navigation to user profiles on list item click|UserProfileFragment| 
 
 ## FilterFragment 
 |Responsibilities|Collaborators|
