@@ -82,4 +82,14 @@
 |----------------|-------------|
 |Store a composed Filter object to represent mood filtering criteria|Filter|
 |Store an optional DBSortOption for sorting the results|DBSortOption|
-|Store optional text used for full-text search (e.g., in reason field)||
+|Store optional text used for full-text search (in reason field)||
+|Provide static constructors for common filter presets (e.g., recent week, public)|MoodEvent, EmotionalState|
+|Combine multiple filters using addFilter methods|Filter, MoodHistoryFilter|
+|Represent query logic for retrieving mood history data from Firestore||
+
+## Privacy 
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Define possible privacy levels for mood events||
+|Provide clear distinction between public and private visibility||
+
