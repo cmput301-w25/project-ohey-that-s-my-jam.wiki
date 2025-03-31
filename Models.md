@@ -93,3 +93,9 @@
 |Define possible privacy levels for mood events||
 |Provide clear distinction between public and private visibility||
 
+## SimpleLocation  
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Store a geographic coordinate (latitude and longitude)||
+|Provide getters and setters for latitude and longitude||
+|Convert to an Android Location object for system compatibility|Location (Android)|
