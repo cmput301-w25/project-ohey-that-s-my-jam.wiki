@@ -95,3 +95,12 @@
 |----------------|-------------|
 |Display username and profile pictures of following or followed users (specified by argument)|[UserManager](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#usermanager)|
 |Display button to view a user's full profile|ProfileActivity|
+
+## FilterFragment 
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Display a dialog UI for setting mood event filter option|DialogFragment, AlertDialog|
+|Provide UI controls to select emotional states, reason text, and recent week flag|ChipGroup, Chip, TextInputEditText|
+|Initialize and populate UI components based on a given FilterOptions object|FilterOptions, EmotionalState|
+|Update FilterOptions object based on user interactions||
+|Notify listener of selected filters when the dialog is dismissed|FilterListener|
