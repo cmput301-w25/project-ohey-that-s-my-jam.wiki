@@ -80,12 +80,9 @@
 ## MoodHistoryFilter
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Store a composed Filter object to represent mood filtering criteria|Filter|
-|Store an optional DBSortOption for sorting the results|DBSortOption|
-|Store optional text used for full-text search (in reason field)||
-|Provide static constructors for common filter presets (e.g., recent week, public)|MoodEvent, EmotionalState|
-|Combine multiple filters using addFilter methods|Filter, MoodHistoryFilter|
-|Represent query logic for retrieving mood history data from Firestore||
+|Filter mood event by reason property|[MoodEvent](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#moodevent)|
+|Filter mood event by created date property||
+|Filter mood event by emotional state||
 
 ## Privacy 
 |Responsibilities|Collaborators|
