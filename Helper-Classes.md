@@ -78,3 +78,12 @@
 |Attach to text input fields and listen for text changes via TextWatcher|TextWatcher| 
 |Trigger appropriate validation logic based on user interaction (on change vs after change)|Editable, CharSequence|
 
+## MoodEventsManager
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Retrieve mood events from Firestore based on filters (public, private, with location)|FirestoreDB<MoodEvent>, MoodEvent|
+|Return mood events as LiveData for UI observation|LiveData, MutableLiveData| 
+|Retrieve mood events with associated user data|UserManager, User|
+|Add, update, or delete mood events in the database|FirestoreDB<MoodEvent>|
+|Store and reuse the last applied filter for consistency|MoodHistoryFilter|
+
