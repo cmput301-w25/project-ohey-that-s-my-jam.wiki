@@ -1,25 +1,25 @@
 # Storyboard Screen Descriptions
-![Mockups](https://github.com/user-attachments/assets/2a6e7482-2b55-43d7-96ff-665c5a622947)
+![Mockups (5)](https://github.com/user-attachments/assets/abb8cc90-6b04-4bce-b3c9-6b0b67645fb2)
 
 # Storyboard Diagrams
 ### Initial Screens
-![initialscreen](https://github.com/user-attachments/assets/3129f8b3-bc70-44f7-a90f-023e6850ac51)
+![image](https://github.com/user-attachments/assets/6bd6eb72-47f3-4d2a-837e-6f70306e2ae1)
 
 ### Map Screen
 ![Mockups](https://github.com/user-attachments/assets/797d99fe-ea6c-417d-a2f1-51a158eb769a)
 
 ### Add/Edit Mood Event
-![Mockups](https://github.com/user-attachments/assets/caa0dfc6-70a2-49fd-b7a1-95eeb5af129d)
+![image](https://github.com/user-attachments/assets/adf2a417-07f5-455a-a0dc-7554115077c3)
 
 ### Timeline
-![Mockups](https://github.com/user-attachments/assets/e1ad71d7-1d1a-43dd-ba46-d863dc4bd511)
+![image](https://github.com/user-attachments/assets/913cb0de-90f5-4bd6-a458-501ecb727aa5)
 
 ### Profile & List Screens 
-![Mockups](https://github.com/user-attachments/assets/ddb19e75-5921-4432-8afd-e1a5b4f0e7c4)
+![image](https://github.com/user-attachments/assets/64975b74-d448-44fe-9a4b-930811748705)
 
 ### Filter Mood History List
-![Mockups](https://github.com/user-attachments/assets/784ffd43-9e93-4ead-8ef6-ac94fe1a18bc)
+![Mockups (11)](https://github.com/user-attachments/assets/e234c1f2-c479-41c6-9c30-8915f70625e8)
 
 ### Filter Mood Following List
-![Mockups](https://github.com/user-attachments/assets/8589b51e-8e10-4be0-9ddb-2b0451e62edf)
+![Mockups]![image](https://github.com/user-attachments/assets/589ce77a-7a5c-4916-8622-62887d325e49)
 
