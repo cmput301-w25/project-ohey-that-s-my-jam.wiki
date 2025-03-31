@@ -69,3 +69,17 @@
 |Store and manage a text filter for mood reasons||
 |Store, add, and reset a list of selected emotional states for filtering|[EmotionalState](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#emotionalstate)|
 |Build and return a composed MoodHistoryFilter based on selected filter criteria|MoodHistoryFilter|
+
+## FirestoreCollections
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Define constants for each Firestore collection||
+|Store the string name of each collection||
+|Provide the collection name as a string via toString()||
+
+## MoodHistoryFilter
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Store a composed Filter object to represent mood filtering criteria|Filter|
+|Store an optional DBSortOption for sorting the results|DBSortOption|
+|Store optional text used for full-text search (e.g., in reason field)||
