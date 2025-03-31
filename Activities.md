@@ -52,14 +52,14 @@
 |Allow user to specify filters|[MoodHistoryFilter](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#moodhistoryfilter)|
 |Allow user to add new mood event|AddMoodFragment|
 
-## AddEditMoodEventFragment
+## MoodEventAddEditDialogFragment
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Display new mood event options|[MoodHistoryController](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Controllers#moodhistorycontroller)|
-|Show possible emotional states|[EmotionalState](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#emotionalstate)|
-|Display button to add location|[Location](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#location)|
-|Display button to attach an image||
-|Display button to post mood||
+|Display UI for creating/editing mood events|MoodEvent, DialogFragment|
+|Handle mood data input, validation, and submission|TextInputEditText, ChipGroup|
+|Manage optional inputs: image, location, social situation|ImageHandler, LocationHelper, SocialSituation|
+|Save or update mood events via MoodEventsManager|MoodEventsManager|
+|Delete existing mood event|UserManager, AlertDialog|
 
 ## MoodEventDetailsFragment
 |Responsibilities|Collaborators|
