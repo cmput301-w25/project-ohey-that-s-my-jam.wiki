@@ -1,12 +1,3 @@
-## Comment
-|Responsibilities|Collaborators|
-|----------------|-------------|
-|Stores the ID of the associated mood event||
-|Stores the user ID of the comment author||
-|Holds the User object representing the author (excluded from database serialization)||
-|Stores the timestamp of when the comment was created (server-generated)||
-|Stores the textual content of the comment||
-
 ## DatabaseObject
 |Responsibilities|Collaborators|
 |----------------|-------------|
@@ -55,3 +46,18 @@
 |----------------|-------------|
 |Store ID of requesting user|[DatabaseObject](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#databaseobject)|
 |Store ID of requested user||
+
+## Comment
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Stores the ID of the associated mood event||
+|Stores the user ID of the comment author||
+|Holds the User object representing the author (excluded from database serialization)||
+|Stores the timestamp of when the comment was created (server-generated)||
+|Stores the textual content of the comment||
+
+## DBSortOption
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Store the field name to sort by|Query (Firebase Firestore)|
+|Store the sorting direction (ascending or descending)||
