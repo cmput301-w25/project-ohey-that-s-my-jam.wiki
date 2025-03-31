@@ -1,3 +1,12 @@
+## Comment
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Stores the ID of the associated mood event||
+|Stores the user ID of the comment author||
+|Holds the User object representing the author (excluded from database serialization)||
+|Stores the timestamp of when the comment was created (server-generated)||
+|Stores the textual content of the comment||
+
 ## DatabaseObject
 |Responsibilities|Collaborators|
 |----------------|-------------|
