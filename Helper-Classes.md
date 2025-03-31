@@ -77,3 +77,11 @@
 |Convert latitude and longitude to human-readable address info (country, state, city)|Geocoder, Address, Locale| 
 |Provide callback interfaces for returning location and address results or errors|LocationCallback, AddressCallback| 
 |Handle success and error scenarios when retrieving location or address|Activity, runOnUiThread()| 
+
+## TextValidator
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Provide abstract methods for validating input fields during and after typing|TextInputEditText, TextInputLayout|
+|Attach to text input fields and listen for text changes via TextWatcher|TextWatcher| 
+|Trigger appropriate validation logic based on user interaction (on change vs after change)|Editable, CharSequence|
+
