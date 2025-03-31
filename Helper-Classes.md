@@ -43,3 +43,14 @@
 |Filter mood event by reason property|[MoodEvent](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#moodevent)|
 |Filter mood event by created date property||
 |Filter mood event by emotional state||
+
+## CommentHandler
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Retrieve comments for a specific mood event from Firestore|FirestoreDB<Comment>|
+|Load comments and retrieve associated user details|UserManager, User|
+|Add a new comment to the Firestore database|FirestoreDB<Comment>|
+|Return comment counts for a given mood event||
+|Provide callback interfaces for comment updates and count results|Comment, CommentCallback, CommentCountsCallback|
+
+
