@@ -64,10 +64,11 @@
 ## MoodEventDetailsFragment
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Show details of mood event|[MoodEvent](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#moodevent)|
-|Display button to edit mood event||
-|Enable input fields when editing mode is on||
-|Display button to save updated mood event||
+|Display full details of a mood event (user, timestamp, emotion, etc.)|MoodEvent, User, Fragment|
+|Load and show profile picture, mood image, and mood description|ImageHandler, CustomImageSpan|
+|Display location and convert coordinates to address|LocationHelper|
+|Handle user interaction: view profile, unfollow|UserManager, FollowHandler|
+|Display, add, and manage comments on the mood event|CommentHandler, CommentAdapter|
 
 ## FollowListFragment 
 |Responsibilities|Collaborators|
