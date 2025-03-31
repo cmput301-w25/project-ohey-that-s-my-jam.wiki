@@ -68,3 +68,12 @@
 |Retrieve the file extension from an image Uri|MimeTypeMap, ContentResolver|
 |Retrieve the file size of an image given its Uri|AssetFileDescriptor, ContentResolver|
 |Define a callback interface for handling upload success/failure|UploadCallback| 
+
+## LocationHelper
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Request location permissions from the user|ActivityCompat, Manifest|
+|Fetch the device’s current location using the fused location provider|FusedLocationProviderClient, Location|
+|Convert latitude and longitude to human-readable address info (country, state, city)|Geocoder, Address, Locale| 
+|Provide callback interfaces for returning location and address results or errors|LocationCallback, AddressCallback| 
+|Handle success and error scenarios when retrieving location or address|Activity, runOnUiThread()| 
