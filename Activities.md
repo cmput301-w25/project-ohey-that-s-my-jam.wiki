@@ -25,12 +25,16 @@
 ## MapsFragment
 |Responsibilities|Collaborators|
 |----------------|-------------|
-|Display map of mood events using Google Maps API|[Location](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#location)|
-|Allow the user to filter mood events|[MoodHistoryController](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Controllers#moodhistorycontroller)|
-||[MoodHistoryFilter](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#moodhistoryfilter)|
-||[User](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#user)|
+|Display mood events on a Google Map using location-based markers||
+|Handle user interaction with map controls (navigating between markers, applying filters)||
+|Fetch and display user's own mood events or mood events from followed users|MoodEventsManager, MoodEvent|
+|Retrieve and use current location for filtering mood events within a 5km radius|LocationHelper, Location|
+|Dynamically generate custom map markers using emotional state icons and usernames|BitmapDescriptor, Drawable, Canvas| 
+|Handle asynchronous data updates using LiveData and ViewLifecycleOwner|LiveData, getViewLifecycleOwner()| 
+|Observe mood events and update map markers accordingly|MoodEventsManager, User|
+|Add random noise to coordinates to prevent marker overlap||
 
-## ProfileActivity
+## UserProfileFragment 
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Display profile page|[User](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#user)|
@@ -40,7 +44,7 @@
 |Allow user to see requests list|RequestsActivity|
 |Allow user to add new mood event|AddMoodFragment|
 
-## FeedActivity
+## MainActivity
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Get mood events posted by users that have accepted follow request|[UserManager](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#usermanager)|
@@ -48,7 +52,7 @@
 |Allow user to specify filters|[MoodHistoryFilter](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Helper-Classes#moodhistoryfilter)|
 |Allow user to add new mood event|AddMoodFragment|
 
-## AddMoodFragment
+## AddEditMoodEventFragment
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Display new mood event options|[MoodHistoryController](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Controllers#moodhistorycontroller)|
@@ -57,7 +61,7 @@
 |Display button to attach an image||
 |Display button to post mood||
 
-## MoodActivity
+## MoodEventDetailsFragment
 |Responsibilities|Collaborators|
 |----------------|-------------|
 |Show details of mood event|[MoodEvent](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#moodevent)|
