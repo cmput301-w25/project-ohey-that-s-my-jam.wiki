@@ -61,3 +61,11 @@
 |----------------|-------------|
 |Store the field name to sort by|Query (Firebase Firestore)|
 |Store the sorting direction (ascending or descending)||
+
+## FilterOptions
+|Responsibilities|Collaborators|
+|----------------|-------------|
+|Store and manage the "last 7 days" filter option ||
+|Store and manage a text filter for mood reasons||
+|Store, add, and reset a list of selected emotional states for filtering|[EmotionalState](https://github.com/cmput301-w25/project-ohey-that-s-my-jam/wiki/Models#emotionalstate)|
+|Build and return a composed MoodHistoryFilter based on selected filter criteria|MoodHistoryFilter|
